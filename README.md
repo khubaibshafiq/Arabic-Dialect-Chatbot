@@ -1,0 +1,1 @@
+A multi-dialect Arabic translation chatbot supporting Hijazi, Najdi, and Gulf dialects powered by Llama 3.3 70B via Groq API. Uses few-shot prompting to deliver accurate dialect translation, romanization, and tutor notes in structured JSON. Features a quiz mode, word-of-the-day, and full Docker deployment.
